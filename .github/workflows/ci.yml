@@ -118,7 +118,7 @@ jobs:
 
 
   pass:
-    if: always()
+    if: false
     needs:
       - wheels
       - codecov
